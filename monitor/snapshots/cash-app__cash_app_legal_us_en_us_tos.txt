@@ -55,6 +55,7 @@ Sending money from your Cash App Balance using the Remittance Service (bank tran
 Sending money from your Cash App Balance using the Remittance Service (bank transfer) $1.99 If the transfer amount is less than $300, there is a transfer fee.
 The Banks currently include: Wells Fargo Bank, N.A., Member FDIC Sutton Bank, Member FDIC The Bancorp Bank, N.A., Member FDIC We may add or remove a Bank at any time and without notice.
 The Bills and Subscriptions Service is not intended to provide legal, tax, investment or insurance advice.
+The Company could combine your funds with the funds of other customers and pool these funds into one or more bank accounts in the Company’s name.
 The FDIC insures your balance only in the event that the Bank identified above holding your funds fails.
 The FDIC insures your balance only in the event that the bank holding those funds fails.
 The Sender may select either (1) cash pickup at a paying agent location we have partnered with or (2) deposit into the Designated Recipient’s bank account in the destination country.
